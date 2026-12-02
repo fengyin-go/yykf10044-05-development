@@ -253,3 +253,41 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+/* 土层施用判据 / 苗床边入口 */
+.criteria-panel {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #eef4ec;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+.criteria-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+.criteria-head h3 { margin: 0 0 6px; font-size: 16px; }
+.criteria-note { color: var(--muted); font-size: 12px; line-height: 1.6; margin: 4px 0; }
+.panel-message { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 13px; margin: 10px 0; }
+.criterion-card { background: #fff; border: 1px solid var(--border); border-left: 4px solid #708c70; border-radius: 8px; padding: 12px; margin-top: 10px; }
+.criterion-card[data-mode="pilot"] { border-left-color: #ab6e29; }
+.criterion-card[data-mode="blocked"] { border-left-color: #b42318; }
+.criterion-card[data-mode="done"] { border-left-color: #94a3b8; }
+.criterion-title { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 13px; }
+.mode-badge { background: #dce9cc; color: #163e32; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 700; }
+.criterion-card[data-mode="pilot"] .mode-badge { background: #fdf1dd; color: #7a4a12; }
+.criterion-card[data-mode="blocked"] .mode-badge { background: #fbe4e2; color: #8f1d14; }
+.criterion-basis { margin: 10px 0 4px; font-size: 14px; }
+.criterion-basis strong { font-size: 20px; color: #175849; }
+.criteria-reasons { margin: 4px 0; padding-left: 18px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.criterion-next { margin: 6px 0; font-size: 13px; }
+.layer-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 12px; margin: 8px 0; }
+.layer-label { background: #e6ede7; border-radius: 4px; padding: 2px 6px; color: #344e40; font-weight: 700; }
+.resample-flag { background: #fdf1dd; color: #7a4a12; border-radius: 6px; padding: 4px 8px; font-size: 12px; }
+.criterion-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.inline-field { display: flex; gap: 6px; align-items: center; font-size: 12px; color: var(--muted); }
+.inline-field input { width: 5.5em; border: 1px solid #9eafa4; border-radius: 6px; padding: 6px 8px; font: inherit; }
+.trip-list { margin-top: 10px; border-top: 1px dashed var(--border); padding-top: 8px; font-size: 12px; }
+.trip-list p { margin: 4px 0; color: var(--muted); }
+.field-page { max-width: 720px; }
+.field-lookup { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; background: #fff; border: 1px solid var(--border); padding: 12px; border-radius: 10px; margin-bottom: 12px; }
+.field-lookup label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+.field-lookup input { font: inherit; border: 1px solid #9eafa4; border-radius: 6px; padding: 10px; min-width: 12em; }
+.field-card .criterion-basis { font-size: 14px; }
+.field-card .btn { min-height: 48px; }

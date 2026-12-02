@@ -19,6 +19,8 @@ export type ModuleMeta = {
   actionTargets: Record<string, string>
   hold?: { action: string; source: string; match_field: string; source_status: string; message: string } | null
   metrics: string[]
+  // 落在该模块页面的土层施用判据与工作流名（施肥页看「待施肥判据」，土壤页看「复采待办」）。
+  criteria?: string[]
 }
 
 export type PageResult = {
